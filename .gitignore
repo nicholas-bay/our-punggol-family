@@ -1,0 +1,7 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+# video and recording material stays local
+video-kit/
+audio/
